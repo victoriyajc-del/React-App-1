@@ -9,7 +9,6 @@ export default function Sidebar({ initialMenuItems }) {
   let [newMenuItem, setNewMenuItem] = useState("")
   let [menuItems, setMenuItems] = useState(initialMenuItems)
   let [filter, setFilter] = useState("")
-
   
   let addMenuItem = useCallback(() => {
     const trimmed = newMenuItem.trim()
